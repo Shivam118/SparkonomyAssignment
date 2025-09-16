@@ -1,0 +1,3 @@
+import * as React from "react";
+const Component = props => <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 14.167 14.167" {...props}><path xmlns="http://www.w3.org/2000/svg" fill="currentColor" d="M1.25 12.913h1.051l8.531-8.53-1.052-1.05-8.53 8.53zM0 14.163v-2.82L10.992.363a1.29 1.29 0 0 1 .897-.36q.25 0 .485.09c.157.06.295.15.416.28l1.018 1.03q.194.18.276.42a1.37 1.37 0 0 1-.003.95c-.057.15-.148.29-.273.41L2.82 14.163zm10.297-10.29-.517-.54 1.052 1.05z" /></svg>;
+export default Component;
